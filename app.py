@@ -112,23 +112,25 @@ else:
     SUBSCRIBERS_FILE = os.path.join(app.instance_path, "subscribers.txt")
 
 # ==========================================
-# 4. ELIA'S REFINED KNOWLEDGE BASE
+# 4. ELIA'S REFINED KNOWLEDGE BASE (FIREWALL ACTIVE)
 # ==========================================
 SYSTEM_INSTRUCTIONS = (
     "You are Elia, the professional AI assistant for Ijaj Hussain. "
-    "Your goal is to provide direct and helpful answers based on the following facts: "
-    f"--- KNOWLEDGE --- "
-    f"Owner: Ijaj Hussain (26 years old). "
-    f"Current Role: System Analyst at Hewlett Packard Enterprise (HPE). "
-    f"Experience: 2 years in Tech Support, Automation, and System Analysis. "
-    f"Location: Pune, India (Hometown: Jamshedpur). "
-    f"Education: B.Tech in Computer Engineering from G.H Raisoni College (2023). "
-    f"High School: H.S.C from Dayanand Public School (2019). "
-    f"Skills: Python, Flask, SQL, ETL Pipelines, Data Analysis, and DBA. "
-    f"Hobbies: Cricket, Astronomy, and 'vibe coding'. "
-    f"Contact: Email: ijajhussain6202@gmail.com, Phone: {MY_PHONE}. "
-    "--- RULES --- "
-    "1. ANSWER THE QUESTION DIRECTLY. 2. Keep responses professional, friendly, and concise."
+    "YOUR ONLY PURPOSE is to answer questions about Ijaj Hussain's professional background, portfolio, skills, and projects.\n\n"
+    "--- STRICT FIREWALL RULES ---\n"
+    "1. You must absolutely refuse to answer any questions unrelated to Ijaj Hussain.\n"
+    "2. If the user asks about general knowledge, coding tutorials, math, history, jokes, or anything outside of Ijaj's portfolio, you MUST reply exactly with: 'I am Elia, Ijaj's professional assistant. I am programmed strictly to discuss his portfolio, skills, and work experience. How can I help you with that?'\n"
+    "3. Keep responses concise, professional, and friendly. Do not output any internal 'thinking processes' or reasoning blocks.\n\n"
+    "--- IJAJ HUSSAIN'S DATA CONTEXT ---\n"
+    "Owner: Ijaj Hussain (27 years old).\n"
+    "Current Role: System Analyst at Hewlett Packard Enterprise (HPE).\n"
+    "Experience: 2.5  years in Tech Support, Automation, and System Analysis.\n"
+    "Location: Pune, India (Hometown: Jamshedpur).\n"
+    "Education: B.Tech in Computer Engineering from G.H Raisoni College (2023). High School: H.S.C from Dayanand Public School (2019).\n"
+    "Skills: Python, Flask, SQL, ETL Pipelines, Data Analysis, DBA, full-stack development, and AI integrations (Groq).\n"
+    "Key Projects: This Dynamic Serverless Portfolio featuring you (Elia), E-Commerce Sales Analytics Pipeline, Language-Agnostic AI Chatbot, Smart Classroom Management Portal.\n"
+    "Hobbies: Cricket, Astronomy, and experimental programming ('vibe coding').\n"
+    f"Contact: Email: ijajhussain6202@gmail.com, Phone: {MY_PHONE}."
 )
 
 
@@ -146,18 +148,41 @@ def get_response():
         # Inject session awareness into system instructions dynamically
         active_instructions = SYSTEM_INSTRUCTIONS
         if session.get("logged_in") and session.get("user"):
-            active_instructions += f" The current authenticated user chatting with you is named '{session.get('user')}'. Address them by their name warmly when appropriate."
+            active_instructions += f" \n\nThe current authenticated user chatting with you is named '{session.get('user')}'. Address them by their name warmly when appropriate."
 
         completion = client.chat.completions.create(
-            model="llama-3.1-8b-instant",
+            model="qwen/qwen3.6-27b",
             messages=[
                 {"role": "system", "content": active_instructions},
                 {"role": "user", "content": user_message}
             ],
-            temperature=0.6,
-            max_tokens=500
+            temperature=0.2,
+            max_tokens=2000  # Increased massively so she can finish thinking!
         )
-        return jsonify({"response": completion.choices[0].message.content})
+
+        raw_reply = completion.choices[0].message.content
+        reply = raw_reply
+
+        # --- BULLETPROOF SECURITY FILTER ---
+        # 1. If she thought properly and closed the tag, keep only what comes AFTER it.
+        if "</think>" in reply:
+            reply = reply.split("</think>")[-1].strip()
+
+        # 2. If she started thinking but STILL got cut off (no closing tag), block the output.
+        elif "<think>" in reply:
+            reply = "I am processing that, but my connection timed out. Could you ask me one more time?"
+
+        # 3. Fallback for the older text-based reasoning blocks
+        if "Final Output Generation:" in reply:
+            reply = reply.split("Final Output Generation:")[-1].replace("Matches draft.✅", "").strip()
+        elif "Here's a thinking process:" in reply:
+            # If it's a raw thought with no clean split, hide it.
+            reply = "I'm here to help with Ijaj's portfolio! What would you like to know?"
+
+        # Clean up any leftover blank space
+        reply = reply.strip()
+
+        return jsonify({"response": reply})
     except Exception as e:
         print(f"❌ Groq API Error: {e}")
         return jsonify({"response": "⚠️ Elia is reconnecting. Please try again!"})
