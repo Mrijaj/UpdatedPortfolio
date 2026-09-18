@@ -99,6 +99,7 @@ class User(db.Model):
 # 3. GROQ / ELIA CONFIGURATION
 # ==========================================
 GROQ_KEY = os.getenv("GROQ_API_KEY")
+GROQ_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-20b")
 MY_PHONE = os.getenv("MY_PHONE", "6202736628")
 GOOGLE_CLIENT_ID = os.getenv("GOOGLE_CLIENT_ID")
 
@@ -124,7 +125,7 @@ SYSTEM_INSTRUCTIONS = (
     "--- IJAJ HUSSAIN'S DATA CONTEXT ---\n"
     "Owner: Ijaj Hussain (27 years old).\n"
     "Current Role: System Analyst at Hewlett Packard Enterprise (HPE).\n"
-    "Experience: 2.5  years in Tech Support, Automation, and System Analysis.\n"
+    "Experience: 2.5 years in Tech Support, Automation, and System Analysis.\n"
     "Location: Pune, India (Hometown: Jamshedpur).\n"
     "Education: B.Tech in Computer Engineering from G.H Raisoni College (2023). High School: H.S.C from Dayanand Public School (2019).\n"
     "Skills: Python, Flask, SQL, ETL Pipelines, Data Analysis, DBA, full-stack development, and AI integrations (Groq).\n"
@@ -151,35 +152,31 @@ def get_response():
             active_instructions += f" \n\nThe current authenticated user chatting with you is named '{session.get('user')}'. Address them by their name warmly when appropriate."
 
         completion = client.chat.completions.create(
-            model="qwen/qwen3.6-27b",
+            model=GROQ_MODEL,
             messages=[
                 {"role": "system", "content": active_instructions},
                 {"role": "user", "content": user_message}
             ],
             temperature=0.2,
-            max_tokens=2000  # Increased massively so she can finish thinking!
+            max_tokens=2000
         )
 
         raw_reply = completion.choices[0].message.content
         reply = raw_reply
 
         # --- BULLETPROOF SECURITY FILTER ---
-        # 1. If she thought properly and closed the tag, keep only what comes AFTER it.
+        # 1. Strip reasoning tags if present
         if "</think>" in reply:
             reply = reply.split("</think>")[-1].strip()
-
-        # 2. If she started thinking but STILL got cut off (no closing tag), block the output.
         elif "<think>" in reply:
             reply = "I am processing that, but my connection timed out. Could you ask me one more time?"
 
-        # 3. Fallback for the older text-based reasoning blocks
+        # 2. Fallback for older text-based reasoning blocks
         if "Final Output Generation:" in reply:
             reply = reply.split("Final Output Generation:")[-1].replace("Matches draft.✅", "").strip()
         elif "Here's a thinking process:" in reply:
-            # If it's a raw thought with no clean split, hide it.
             reply = "I'm here to help with Ijaj's portfolio! What would you like to know?"
 
-        # Clean up any leftover blank space
         reply = reply.strip()
 
         return jsonify({"response": reply})
