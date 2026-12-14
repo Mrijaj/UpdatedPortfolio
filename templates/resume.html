@@ -7,7 +7,7 @@
         <div>
             <h1 style="font-size: 3.5rem; margin: 0; line-height: 1;">Resume</h1>
             <p style="color: var(--primary-color); font-weight: bold; margin-top: 15px; font-size: 1.2rem; line-height: 1.4;">
-                System Analyst @ HPE | Python Developer | DevOps Enthusiast
+                Software Engineer | Python Developer | System Analyst @ HPE
             </p>
         </div>
         <div style="display: flex; flex-direction: column; gap: 8px; color: gray; font-size: 0.95rem; text-align: right; min-width: 220px;">
@@ -18,6 +18,18 @@
             <div style="display: flex; align-items: center; gap: 10px; justify-content: flex-end;">
                 <a href="mailto:ijajhussain6202@gmail.com" style="color: gray; text-decoration: none;">ijajhussain6202@gmail.com</a>
                 <i class="fas fa-envelope" style="color: var(--primary-color); width: 16px;"></i>
+            </div>
+            <div style="display: flex; align-items: center; gap: 10px; justify-content: flex-end;">
+                <a href="tel:+916202736628" style="color: gray; text-decoration: none;">+91 6202736628</a>
+                <i class="fas fa-phone" style="color: var(--primary-color); width: 16px;"></i>
+            </div>
+            <div style="display: flex; align-items: center; gap: 14px; justify-content: flex-end; margin-top: 2px;">
+                <a href="https://github.com/Mrijaj" target="_blank" style="color: var(--primary-color); text-decoration: none; font-weight: bold; font-size: 0.9rem;">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
+                <a href="https://www.linkedin.com" target="_blank" style="color: var(--primary-color); text-decoration: none; font-weight: bold; font-size: 0.9rem;">
+                    <i class="fab fa-linkedin"></i> LinkedIn
+                </a>
             </div>
         </div>
     </header>
@@ -33,12 +45,13 @@
                     <div style="position: absolute; left: -31px; top: 0; width: 10px; height: 10px; background: var(--primary-color); border-radius: 50%; border: 4px solid var(--bg-color);"></div>
                     <span style="background: var(--nav-bg); border: 1px solid var(--primary-color); color: var(--primary-color); padding: 2px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: bold;">2019 - 2023</span>
                     <h4 style="margin: 15px 0 5px 0; font-size: 1.2rem;">B.Tech in Computer Engineering</h4>
-                    <p style="color: gray; font-size: 0.95rem;">
-                        G.H Raisoni College of Engineering
+                    <p style="color: gray; font-size: 0.95rem; margin-bottom: 4px;">
+                        G.H Raisoni College of Engineering &amp; Management
                         <a href="https://ghrcemp.raisoni.net/computer-engineering" target="_blank" style="color: var(--primary-color); text-decoration: none; margin-left: 8px; font-size: 0.8rem;">
                             <i class="fas fa-link"></i> <i class="fas fa-arrow-right"></i>
                         </a>
                     </p>
+                    <small style="color: var(--primary-color); font-weight: bold; font-size: 0.85rem;">CGPA: 7.15</small>
                 </div>
                 <div style="position: relative;">
                     <div style="position: absolute; left: -31px; top: 0; width: 10px; height: 10px; background: var(--primary-color); border-radius: 50%; border: 4px solid var(--bg-color);"></div>
@@ -70,9 +83,10 @@
                         </a>
                     </p>
                     <ul style="font-size: 0.9rem; line-height: 1.6; color: gray; padding-left: 15px;">
-                        <li><strong>Technical Troubleshooting:</strong> Delivering high-tier technical support for HPE products, utilizing Linux CLI for deep-dive log analysis and diagnostics.</li>
-                        <li><strong>Python Automation:</strong> Developed custom scripts to automate routine system health checks, reducing manual intervention by 40%.</li>
-                        <li><strong>DevOps Integration:</strong> Applied CI/CD principles and automated logging into incident management workflows for optimized support response.</li>
+                        <li><strong>Enterprise Resource Escalation App:</strong> Engineered and deployed a Power Apps solution integrated with Salesforce CRM, Power Automate, and backend workflows to streamline cross-functional escalation triage and resource assignment.</li>
+                        <li><strong>Bi-Directional Systems Integration:</strong> Architected real-time data integrations between Salesforce objects and internal applications via Power Automate, eliminating redundant manual data entry.</li>
+                        <li><strong>NADO Dispatch Tool:</strong> Built and deployed a production C#/.NET 8 desktop application automating multi-step dispatch tracking, real-time status monitoring, and operational reporting.</li>
+                        <li><strong>Python &amp; SQL Automation:</strong> Automated operational log analysis, server monitoring, and data-processing pipelines while optimizing relational SQL queries—reducing repetitive maintenance overhead by 20% and maintaining 99.9% uptime/SLA compliance.</li>
                     </ul>
                 </div>
             </div>
@@ -85,12 +99,12 @@
                 Technical Skills
             </h2>
             {% set skills = [
-                ('Python (Automation & Logic)', 95),
-                ('SQL (Database Management)', 85),
-                ('Linux / CLI (Diagnostics)', 90),
-                ('Data Analysis (Pandas, NumPy, Matplotlib)', 80),
-                ('Web Dev (Flask, REST APIs)', 80),
-                ('Git & DevOps', 75)
+                ('Python & Backend (Flask, Django, REST APIs)', 95),
+                ('Power Platform & CRM (Power Apps, Power Automate, Salesforce, Dataverse)', 90),
+                ('Databases & SQL (PostgreSQL, MySQL, MS SQL Server, SQLite, Supabase)', 88),
+                ('Desktop & Systems Dev (C#, .NET 8, WPF, WebView2)', 85),
+                ('AI & LLM Integration (Prompt Engineering, Groq & Gemini APIs)', 85),
+                ('Enterprise Support & Ops (Linux, Troubleshooting, SLA Management, Git)', 90)
             ] %}
             {% for skill, percent in skills %}
             <div style="margin-bottom: 25px;">
@@ -107,7 +121,7 @@
 
         <section>
             <h2 style="border-bottom: 3px solid var(--primary-color); display: inline-block; padding-bottom: 5px; margin-bottom: 30px; font-size: 1.8rem;">
-                Certificates & Learning
+                Certificates &amp; Learning
             </h2>
             <div style="display: grid; gap: 20px;">
                 <div class="card" style="display: flex; align-items: center; padding: 20px; gap: 20px; border-left: 5px solid var(--primary-color);">
@@ -141,96 +155,97 @@
 
             <div class="card" style="padding: 25px; border-left: 5px solid var(--primary-color); display: flex; flex-direction: column;">
                 <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;">
-                    <h4 style="margin: 0; font-size: 1.3rem;">Ecommerce Data Pipeline</h4>
-                    <a href="https://github.com/Mrijaj/ecommerce-data-pipeline" target="_blank" style="color: var(--primary-color); text-decoration: none; font-size: 0.85rem; font-weight: bold;">
-                        View Project <i class="fas fa-external-link-alt"></i>
-                    </a>
+                    <h4 style="margin: 0; font-size: 1.3rem;">Resource Escalation Enterprise App</h4>
+                    <span style="color: var(--primary-color); font-size: 0.8rem; font-weight: bold; white-space: nowrap;">
+                        <i class="fas fa-building"></i> Enterprise • 07/2026
+                    </span>
                 </div>
-                <p style="color: gray; margin-top: 10px; font-size: 0.9rem;">End-to-end real-time data engineering pipeline using Kafka, Spark Streaming, and Spark Batch for daily sales aggregation.</p>
-                <div style="display: flex; flex-wrap: wrap; gap: 8px; margin: 15px 0;">
-                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Kafka</span>
-                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Spark Streaming</span>
-                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Python</span>
-                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Docker</span>
-                </div>
-            </div>
-
-            <div class="card" style="padding: 25px; border-left: 5px solid var(--primary-color); display: flex; flex-direction: column;">
-                <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;">
-                    <h4 style="margin: 0; font-size: 1.3rem;">Personal Portfolio Website</h4>
-                    <a href="https://github.com/Mrijaj/UpdatedPortfolio" target="_blank" style="color: var(--primary-color); text-decoration: none; font-size: 0.85rem; font-weight: bold;">
-                        View Project <i class="fas fa-external-link-alt"></i>
-                    </a>
-                </div>
-                <p style="color: gray; margin-top: 10px; font-size: 0.9rem;">Professional portfolio featuring dark mode, AI assistant integration, and a modular resume structure.</p>
-                <div style="display: flex; flex-wrap: wrap; gap: 8px; margin: 15px 0;">
-                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Flask</span>
-                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Python</span>
-                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">JavaScript</span>
-                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">CSS3</span>
+                <p style="color: gray; margin-top: 10px; font-size: 0.9rem;">Enterprise escalation tracking portal enabling support leads and analysts to assign and re-allocate on-call technical resources, featuring custom REST connectors syncing with Salesforce CRM in real time and SLA-based escalation alerts.</p>
+                <div style="display: flex; flex-wrap: wrap; gap: 8px; margin: 15px 0 0 0;">
+                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Power Apps</span>
+                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Salesforce CRM</span>
+                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Power Automate</span>
+                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Dataverse</span>
                 </div>
             </div>
 
             <div class="card" style="padding: 25px; border-left: 5px solid var(--primary-color); display: flex; flex-direction: column;">
                 <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;">
-                    <h4 style="margin: 0; font-size: 1.3rem;">Personal Blog Website</h4>
-                    <a href="https://github.com/Mrijaj/Blog-Website" target="_blank" style="color: var(--primary-color); text-decoration: none; font-size: 0.85rem; font-weight: bold;">
-                        View Project <i class="fas fa-external-link-alt"></i>
-                    </a>
+                    <h4 style="margin: 0; font-size: 1.3rem;">NADO Dispatch Tool</h4>
+                    <span style="color: var(--primary-color); font-size: 0.8rem; font-weight: bold; white-space: nowrap;">
+                        <i class="fas fa-desktop"></i> Enterprise • 01/2026
+                    </span>
                 </div>
-                <p style="color: gray; margin-top: 10px; font-size: 0.9rem;">Feature-rich blog with user authentication, comment systems, and SQLite database management.</p>
-                <div style="display: flex; flex-wrap: wrap; gap: 8px; margin: 15px 0;">
-                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Flask</span>
+                <p style="color: gray; margin-top: 10px; font-size: 0.9rem;">Production Windows desktop companion app providing real-time dispatch monitoring, interactive status dashboards, local SQLite persistence, embedded WebView2 platform integration, and automated ClickOnce/MSBuild deployment pipelines.</p>
+                <div style="display: flex; flex-wrap: wrap; gap: 8px; margin: 15px 0 0 0;">
+                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">C# / .NET 8</span>
+                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">WPF</span>
                     <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">SQLite</span>
+                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">WebView2</span>
+                </div>
+            </div>
+
+            <div class="card" style="padding: 25px; border-left: 5px solid var(--primary-color); display: flex; flex-direction: column;">
+                <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;">
+                    <h4 style="margin: 0; font-size: 1.3rem;">Language-Agnostic Chatbot API</h4>
+                    <a href="https://github.com/Mrijaj/Language-Agnostic-Chatbot" target="_blank" style="color: var(--primary-color); text-decoration: none; font-size: 0.85rem; font-weight: bold; white-space: nowrap;">
+                        View Project <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+                <p style="color: gray; margin-top: 10px; font-size: 0.9rem;">RESTful API built to process multilingual user inputs and generate context-aware responses using LLM integration and structured prompt engineering across multiple languages.</p>
+                <div style="display: flex; flex-wrap: wrap; gap: 8px; margin: 15px 0 0 0;">
+                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Python</span>
+                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Flask</span>
                     <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">REST API</span>
-                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">HTML/CSS</span>
+                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">LLM Integration</span>
+                </div>
+            </div>
+
+            <div class="card" style="padding: 25px; border-left: 5px solid var(--primary-color); display: flex; flex-direction: column;">
+                <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;">
+                    <h4 style="margin: 0; font-size: 1.3rem;">Personal Portfolio &amp; AI Assistant</h4>
+                    <a href="https://github.com/Mrijaj/UpdatedPortfolio" target="_blank" style="color: var(--primary-color); text-decoration: none; font-size: 0.85rem; font-weight: bold; white-space: nowrap;">
+                        View Project <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+                <p style="color: gray; margin-top: 10px; font-size: 0.9rem;">Full-stack serverless portfolio deployed at <a href="https://www.ijajportfolio.online" target="_blank" style="color: var(--primary-color); text-decoration: none;">ijajportfolio.online</a> featuring cloud PostgreSQL persistence, blog management, OAuth login, and Elia (context-aware AI assistant).</p>
+                <div style="display: flex; flex-wrap: wrap; gap: 8px; margin: 15px 0 0 0;">
+                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Python</span>
+                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Flask</span>
+                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">PostgreSQL</span>
+                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Groq / LLM API</span>
                 </div>
             </div>
 
             <div class="card" style="padding: 25px; border-left: 5px solid var(--primary-color); display: flex; flex-direction: column;">
                 <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;">
                     <h4 style="margin: 0; font-size: 1.3rem;">Sales Performance Analytics</h4>
-                    <a href="https://github.com/Mrijaj/Sales-performance" target="_blank" style="color: var(--primary-color); text-decoration: none; font-size: 0.85rem; font-weight: bold;">
+                    <a href="https://github.com/Mrijaj/Sales-performance" target="_blank" style="color: var(--primary-color); text-decoration: none; font-size: 0.85rem; font-weight: bold; white-space: nowrap;">
                         View Project <i class="fas fa-external-link-alt"></i>
                     </a>
                 </div>
-                <p style="color: gray; margin-top: 10px; font-size: 0.9rem;">Engineered a rapid development sprint for a sales analytics engine, designing efficient ETL data pipelines utilizing `.parquet` files.</p>
-                <div style="display: flex; flex-wrap: wrap; gap: 8px; margin: 15px 0;">
+                <p style="color: gray; margin-top: 10px; font-size: 0.9rem;">High-throughput sales analytics engine and interactive dashboard powered by Polars and Parquet ETL pipelines for rapid multi-million-row aggregation.</p>
+                <div style="display: flex; flex-wrap: wrap; gap: 8px; margin: 15px 0 0 0;">
                     <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Python</span>
+                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Polars</span>
                     <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Flask</span>
                     <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Parquet</span>
-                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">ETL</span>
                 </div>
             </div>
 
             <div class="card" style="padding: 25px; border-left: 5px solid var(--primary-color); display: flex; flex-direction: column;">
                 <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;">
-                    <h4 style="margin: 0; font-size: 1.3rem;">Smart Campus Assistant</h4>
-                    <a href="https://github.com/Mrijaj/Campus-bot" target="_blank" style="color: var(--primary-color); text-decoration: none; font-size: 0.85rem; font-weight: bold;">
+                    <h4 style="margin: 0; font-size: 1.3rem;">Ecommerce Data Pipeline</h4>
+                    <a href="https://github.com/Mrijaj/ecommerce-data-pipeline" target="_blank" style="color: var(--primary-color); text-decoration: none; font-size: 0.85rem; font-weight: bold; white-space: nowrap;">
                         View Project <i class="fas fa-external-link-alt"></i>
                     </a>
                 </div>
-                <p style="color: gray; margin-top: 10px; font-size: 0.9rem;">Developed a targeted conversational AI chatbot designed specifically to assist university students with campus-related queries.</p>
-                <div style="display: flex; flex-wrap: wrap; gap: 8px; margin: 15px 0;">
+                <p style="color: gray; margin-top: 10px; font-size: 0.9rem;">End-to-end real-time data engineering pipeline using Kafka, Spark Streaming, and Spark Batch for daily sales aggregation.</p>
+                <div style="display: flex; flex-wrap: wrap; gap: 8px; margin: 15px 0 0 0;">
+                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Kafka</span>
+                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Spark Streaming</span>
                     <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Python</span>
-                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">LLM</span>
-                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">AI Integration</span>
-                </div>
-            </div>
-
-            <div class="card" style="padding: 25px; border-left: 5px solid var(--primary-color); display: flex; flex-direction: column;">
-                <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;">
-                    <h4 style="margin: 0; font-size: 1.3rem;">Language Agnostic Chatbot</h4>
-                    <a href="https://github.com/Mrijaj/Language-Chatbot" target="_blank" style="color: var(--primary-color); text-decoration: none; font-size: 0.85rem; font-weight: bold;">
-                        View Project <i class="fas fa-external-link-alt"></i>
-                    </a>
-                </div>
-                <p style="color: gray; margin-top: 10px; font-size: 0.9rem;">Built and deployed a professional AI assistant integrated with the Groq Llama-3.1 engine, featuring multi-lingual conversational logic.</p>
-                <div style="display: flex; flex-wrap: wrap; gap: 8px; margin: 15px 0;">
-                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Python</span>
-                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Flask</span>
-                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Groq API</span>
-                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">JavaScript</span>
+                    <span style="background: rgba(37,99,235,0.1); color: var(--primary-color); font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--primary-color);">Docker</span>
                 </div>
             </div>
 

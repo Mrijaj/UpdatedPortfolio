@@ -3,7 +3,7 @@
 {% from "macros.html" import hero %}
 
 {% block content %}
-    {{ hero("Hi, I'm Ijaj Hussain", "DataScience Learner | Python Enthusiast | Problem Solver", True) }}
+    {{ hero("Hi, I'm Ijaj Hussain", "Software Engineer | Python Developer | System Analyst @ HPE", True) }}
 
     <section class="services">
         <h2>What I Do</h2>
@@ -14,7 +14,23 @@
                     <i class="fa-solid fa-server"></i>
                 </div>
                 <h3>Backend Development</h3>
-                <p>Building scalable APIs and web applications using <strong>Python</strong> and <strong>Flask</strong>.</p>
+                <p>Building scalable REST APIs and full-stack web applications using <strong>Python</strong>, <strong>Flask</strong>, and <strong>Django</strong>.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon-box">
+                    <i class="fa-solid fa-diagram-project"></i>
+                </div>
+                <h3>Enterprise Automation</h3>
+                <p>Engineering <strong>Power Apps</strong>, <strong>Power Automate</strong> workflows, and bi-directional <strong>Salesforce CRM</strong> integrations.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon-box">
+                    <i class="fa-solid fa-desktop"></i>
+                </div>
+                <h3>Desktop &amp; Systems Dev</h3>
+                <p>Developing production Windows applications with <strong>C#</strong>, <strong>.NET 8</strong>, <strong>WPF</strong>, and embedded <strong>WebView2</strong>.</p>
             </div>
 
             <div class="card">
@@ -22,17 +38,61 @@
                     <i class="fa-solid fa-chart-line"></i>
                 </div>
                 <h3>Data Engineering</h3>
-                <p>Designing <strong>ETL pipelines</strong>, performing data analysis, and transforming raw data into insights.</p>
+                <p>Designing high-throughput <strong>ETL pipelines</strong>, log analysis workflows, and data processing using <strong>Python</strong> and <strong>Polars</strong>.</p>
             </div>
 
             <div class="card">
                 <div class="icon-box">
                     <i class="fa-solid fa-database"></i>
                 </div>
-                <h3>Database Admin (DBA)</h3>
-                <p>Expert in <strong>SQL</strong>, schema design, and database optimization/management.</p>
+                <h3>Database Management</h3>
+                <p>Designing schemas and optimizing SQL queries across <strong>PostgreSQL</strong>, <strong>MS SQL Server</strong>, <strong>MySQL</strong>, and <strong>SQLite</strong>.</p>
             </div>
 
+            <div class="card">
+                <div class="icon-box">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+                <h3>AI &amp; LLM Integration</h3>
+                <p>Building context-aware assistants and multilingual APIs powered by <strong>LLM integration</strong> and structured prompt engineering.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="services">
+        <h2>Featured Projects</h2>
+        <div class="cards-container">
+
+            <div class="card">
+                <div class="icon-box">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <h3>Resource Escalation App</h3>
+                <p>Enterprise portal built with <strong>Power Apps</strong>, <strong>Power Automate</strong>, and <strong>Salesforce CRM</strong> for real-time escalation triage and SLA alerts.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon-box">
+                    <i class="fa-solid fa-gauge-high"></i>
+                </div>
+                <h3>NADO Dispatch Tool</h3>
+                <p>Production <strong>C# / .NET 8 / WPF</strong> desktop companion app for real-time dispatch monitoring with local <strong>SQLite</strong> persistence and <strong>WebView2</strong>.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon-box">
+                    <i class="fa-solid fa-language"></i>
+                </div>
+                <h3>Language-Agnostic Chatbot</h3>
+                <p>Multilingual RESTful API built with <strong>Python</strong>, <strong>Flask</strong>, and <strong>LLM integration</strong> to process cross-language queries with high accuracy.</p>
+            </div>
+
+        </div>
+        <div style="text-align: center; margin-top: 30px;">
+            <a href="{{ url_for('resume') }}" style="color: var(--primary-color); font-weight: bold; text-decoration: none; font-size: 1rem;">
+                View Full Experience &amp; All Projects &rarr;
+            </a>
         </div>
     </section>
 {% endblock %}
